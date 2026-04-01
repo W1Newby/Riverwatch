@@ -97,7 +97,7 @@ export default function Tides({ city, tides }) {
   //assume the API gives "next" tide first.
   const nextTide = predictions[0];
   const nextType = tideTypeLabel(nextTide.type);
-  const nextTime = formatTideTime(nextTide.t);
+  //const nextTime = formatTideTime(nextTide.t);
   const nextHeight = nextTide.v != null ? `${nextTide.v} ft` : "---";
 
   // Build chart data from the first few tide predictions

@@ -38,7 +38,7 @@ function formatTideTime(tStr) {
   if (!datePart || !timePart) {
     return { time: tStr, date: "" };
   }
-  const [year, month, day] = datePart.split("-");
+  const [month, day] = datePart.split("-");
   const shortDate = month && day ? `${month}/${day}` : datePart;
   return { time: timePart, date: shortDate };
 }
@@ -66,10 +66,10 @@ function debugRiver(river) {
 
 export default function Home({ city, weather, river, tides, air }) {
   // grab a small slice of the hourly data for tiny charts (if present)
-  const hourlyTemps = weather?.hourly?.temperature_2m?.slice(0, 24) || [];
+  //const hourlyTemps = weather?.hourly?.temperature_2m?.slice(0, 24) || [];
   const hourlyPrecip = weather?.hourly?.precipitation?.slice(0, 24) || [];
-  const hourlyHum = weather?.hourly?.relative_humidity_2m?.slice(0, 24) || []; //REVIEW - use later??
-  const hourlyWind = weather?.hourly?.wind_speed_10m?.slice(0, 24) || []; //REVIEW - also for later??
+  //const hourlyHum = weather?.hourly?.relative_humidity_2m?.slice(0, 24) || []; //REVIEW - use later??
+  //const hourlyWind = weather?.hourly?.wind_speed_10m?.slice(0, 24) || []; //REVIEW - also for later??
 
   const current = weather?.current;
 
